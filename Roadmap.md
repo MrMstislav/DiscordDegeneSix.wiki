@@ -5,9 +5,9 @@ Several people have shown interest in working in complementary tools for kathars
 ### Currently implemented features:
 - Roll dice and count successes, triggers and checks for botches.
 - Roll dice against a difficulty, as the above but also returns success or failure of the roll.
+- Initiative tracking system
 
 ### Planned features:
-- Initiative tracking system
 - Character sheet keeping (see below)
 
 ### IDEALISTIC DREAMS
