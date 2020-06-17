@@ -5,7 +5,7 @@ Several people have shown interest in working in complementary tools for kathars
 ### Currently implemented features:
 - Roll dice and count successes, triggers and checks for botches.
 - Roll dice against a difficulty, as the above but also returns success or failure of the roll.
-- Initiative tracking system
+- Initiative tracking system (see [here](https://github.com/MrMstislav/DiscordDegeneSix/wiki/Initiative-Improvements) for improvements)
 
 ### Planned features:
 - Character sheet keeping (see below)
