@@ -5,3 +5,4 @@ Any improvements that are DM'd to me will be placed here
 3. Using "X successes" seems to be causing confusion. Is there a better phrase?
 4. Add a "end of round" printout so that players know when to change their dice
 5. Ego only being used in the first round is causing confusion
+6. The overview is unclear that it's printing successes and not dice
