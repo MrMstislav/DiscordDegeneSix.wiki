@@ -8,3 +8,4 @@ Any improvements that are DM'd to me will be placed here
 - [ ] 6. !! Ego needs to be refactored. I didn't realize it could be used every round
 - [ ] 7. Add a way to remove characters from the initiative
 - [ ] 8. Add all the initiative commands to a category so that it's easier to understand in the help section
+- [ ] 9. Add some aliases to the commands like `initiative-add` and `start`
