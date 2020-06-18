@@ -9,3 +9,4 @@ Any improvements that are DM'd to me will be placed here
 - [x] 7. Add a way to remove characters from the initiative
 - [x] 8. Add all the initiative commands to a category so that it's easier to understand in the help section
 - [x] 9. Add some aliases to the commands like `add-initiative` and `start`
+- [ ] 10. Character names are case sensitive
